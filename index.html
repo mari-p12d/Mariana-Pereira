@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Gerador de Senhas</h2>
+        
+        <div class="input-box">
+            <input type="text" id="password" readonly placeholder="Sua senha aparecerá aqui">
+        </div>
+
+        <div class="strength-container">
+            <span id="strength-text">Força: -</span>
+            <span id="feedback-text" class="feedback"></span>
+            <div class="strength-bar"><div id="bar-fill"></div></div>
+        </div>
+
+        <div class="options">
+            <label>Tamanho da senha: <span id="length-val">12</span></label>
+            <input type="range" id="length" min="4" max="32" value="12">
+        </div>
+
+        <button id="generate-btn">Gerar Senha Forte</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
